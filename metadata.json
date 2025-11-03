@@ -1,0 +1,5 @@
+{
+  "name": "Global Update Express - News Hub",
+  "description": "An AI-powered news platform for Global Update Express. Instantly stream professional news reports from a topic and optional image, powered by Gemini.",
+  "requestFramePermissions": []
+}
